@@ -1,4 +1,4 @@
 export const appConfig = {
-  apiBaseUrl: "/api",
-  featureFlag: false
+ apiBaseUrl: "/api/v1",
+ featureFlag: true
 }
